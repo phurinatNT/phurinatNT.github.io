@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1722">
+  <meta name="description" content="พอร์ตโฟลิโอสมัครฝึกงานด้าน Data Science ของภูริณัฐ สมศรี นักศึกษาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏอุดรธานี">
+  <title>ภูริณัฐ สมศรี | Portfolio</title>
+  <link rel="icon" href="./assets/images/phurinat.png" id="favicon">
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/icons.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/template.css">
+  <script defer src="./content.js"></script>
+  <script defer src="./assets/js/portfolio.js"></script>
+</head>
+<body>
+  <noscript><p class="script-note">เปิด JavaScript เพื่อดูผลงานและเปลี่ยนหน้าในพอร์ตโฟลิโอ</p></noscript>
+  <header class="site-header">
+    <div class="site-bar">
+      <a class="brand" href="#about"><img src="./assets/images/phurinat.png" alt="" width="36" height="36"><span id="brand-name"></span></a>
+    <nav class="navbar" aria-label="เมนูหลัก">
+      <ul class="navbar-list">
+        <li><a class="navbar-link active" href="#about" aria-current="page">เกี่ยวกับฉัน</a></li>
+        <li><a class="navbar-link" href="#resume">ประวัติและทักษะ</a></li>
+        <li><a class="navbar-link" href="#portfolio">ผลงาน</a></li>
+        <li><a class="navbar-link" href="#contact">ติดต่อ</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+  <main>
+    <div class="main-content">
+      <article class="about active" id="about" aria-labelledby="about-title">
+        <div class="intro-banner">
+          <div class="intro-banner-copy">
+            <p class="internship-label">สมัครฝึกงาน</p>
+            <p class="intro-specialty" lang="en">Data <span>Science</span></p>
+            <a class="work-link" href="#portfolio">ดูผลงานและโครงงาน <span aria-hidden="true">↗</span></a>
+          </div>
+          <section class="featured-project" id="featured-project" aria-labelledby="featured-heading" hidden>
+            <div class="featured-bar">
+              <h2 id="featured-heading">โครงงานเด่น</h2>
+              <div class="featured-controls" id="featured-controls">
+                <button id="featured-prev" type="button" aria-label="โครงงานก่อนหน้า"><i class="icon" data-icon="chevron-back" aria-hidden="true"></i></button>
+                <button id="featured-next" type="button" aria-label="โครงงานถัดไป"><i class="icon" data-icon="chevron-forward" aria-hidden="true"></i></button>
+              </div>
+            </div>
+            <div id="featured-preview" aria-live="polite"></div>
+          </section>
+        </div>
+        <header><h2 class="h2 article-title" id="about-title">เกี่ยวกับฉัน</h2></header>
+        <div class="about-text" id="intro"></div>
+        <section class="service" aria-labelledby="service-title">
+          <h3 class="h3 service-title" id="service-title">ด้านที่สนใจ</h3>
+          <ul class="service-list" id="services"></ul>
+          <div class="tech-stack">
+            <h4 class="h4 tech-stack-title" lang="en">Tech Stack</h4>
+            <ul class="clients-list has-scrollbar" tabindex="0" aria-label="เครื่องมือที่ใช้ เลื่อนแนวนอนเพื่อดูเพิ่มเติม" id="tools"></ul>
+          </div>
+        </section>
+        <section class="awards">
+          <h3 class="h3 awards-title">รางวัล การแข่งขัน และกิจกรรม</h3>
+          <ul class="awards-list" id="activities"></ul>
+        </section>
+        <section class="certificates">
+          <h3 class="h3 certificates-title" lang="en">Certificates</h3>
+          <ul class="awards-list certificates-list" id="certificates"></ul>
+        </section>
+      </article>
+
+      <article class="resume" id="resume" aria-labelledby="resume-title" hidden>
+        <header><h2 class="h2 article-title" id="resume-title">ประวัติและทักษะ</h2></header>
+        <section class="resume-document" id="resume-document" aria-labelledby="resume-document-title" hidden>
+          <div>
+            <h3 class="h3" id="resume-document-title">เรซูเม่สำหรับสมัครฝึกงาน</h3>
+            <p>ภาษาอังกฤษและภาษาไทย · PDF 2 หน้า</p>
+          </div>
+          <div class="resume-actions">
+            <a id="resume-preview" target="_blank" rel="noopener">เปิดดู PDF <span aria-hidden="true">↗</span></a>
+            <a id="resume-download" class="resume-download" download>ดาวน์โหลดเรซูเม่ <span aria-hidden="true">↓</span></a>
+          </div>
+        </section>
+        <section class="timeline">
+          <div class="title-wrapper"><span class="icon-box"><i class="icon" data-icon="book-outline" aria-hidden="true"></i></span><h3 class="h3">ประวัติการศึกษา</h3></div>
+          <ol class="timeline-list" id="education"></ol>
+        </section>
+        <section class="timeline">
+          <div class="title-wrapper"><span class="icon-box"><i class="icon" data-icon="briefcase-outline" aria-hidden="true"></i></span><h3 class="h3">ประสบการณ์จากโครงงาน</h3></div>
+          <ol class="timeline-list" id="experience"></ol>
+        </section>
+        <section class="skill">
+          <h3 class="h3 skills-title">ทักษะทางเทคนิค</h3>
+          <div class="skill-tags-card content-card" id="skill-groups"></div>
+        </section>
+        <section class="personal-skills">
+          <h3 class="h3 skills-title">ทักษะส่วนบุคคล</h3>
+          <ul class="personal-list" id="personal-skills"></ul>
+        </section>
+        <section class="personal-skills" id="language-section" hidden>
+          <h3 class="h3 skills-title">ทักษะภาษา</h3>
+          <ul class="personal-list" id="languages"></ul>
+        </section>
+      </article>
+
+      <article class="portfolio" id="portfolio" aria-labelledby="portfolio-title" hidden>
+        <header><h2 class="h2 article-title" id="portfolio-title">ผลงานและโครงงาน</h2></header>
+        <ul class="filter-list" aria-label="หมวดผลงาน" id="filters"></ul>
+        <div class="filter-select-box">
+          <select class="filter-select" id="category" aria-label="เลือกหมวดผลงาน"></select>
+          <i class="icon select-chevron" data-icon="chevron-down" aria-hidden="true"></i>
+        </div>
+        <ul class="project-list" id="projects"></ul>
+        <p class="empty-message" id="no-projects" hidden>กำลังรวบรวมผลงาน</p>
+      </article>
+
+      <article class="contact" id="contact" aria-labelledby="contact-title" hidden>
+        <header><h2 class="h2 article-title" id="contact-title">ติดต่อ</h2></header>
+        <ul class="contact-directory" id="contact-directory" aria-label="ช่องทางติดต่อ"></ul>
+        <section class="mapbox" id="map-panel" aria-label="แผนที่">
+          <div class="map-preview">
+            <i class="icon map-pin" data-icon="location-outline" aria-hidden="true"></i>
+            <p id="map-label"></p>
+            <div class="map-actions">
+              <button type="button" id="load-map">แสดงแผนที่</button>
+              <a id="map-external" target="_blank" rel="noopener noreferrer">เปิดใน Google Maps</a>
+            </div>
+          </div>
+        </section>
+        <p class="empty-message" id="no-contact" hidden>ยังไม่ได้เพิ่มช่องทางติดต่อ</p>
+        <section class="contact-form">
+          <h3 class="h3 form-title">เขียนอีเมลถึงผม</h3>
+          <p class="form-hint" id="form-hint">กรอกข้อความแล้วเปิดแอปอีเมล เพื่อตรวจทานก่อนกดส่ง</p>
+          <form id="contact-form" novalidate aria-describedby="form-hint">
+            <div class="input-wrapper">
+              <div><label class="sr-only" for="sender">ชื่อของคุณ</label><input class="form-input" id="sender" name="name" autocomplete="name" placeholder="ชื่อของคุณ" required aria-describedby="sender-error"><p class="form-error" id="sender-error" aria-live="polite"></p></div>
+              <div><label class="sr-only" for="reply-to">อีเมลสำหรับตอบกลับ</label><input class="form-input" id="reply-to" name="email" type="email" autocomplete="email" placeholder="อีเมลสำหรับตอบกลับ" required aria-describedby="reply-to-error"><p class="form-error" id="reply-to-error" aria-live="polite"></p></div>
+            </div>
+            <label class="sr-only" for="message">ข้อความ</label><textarea class="form-input" id="message" name="message" placeholder="ข้อความที่อยากส่ง" required aria-describedby="message-error"></textarea>
+            <p class="form-error" id="message-error" aria-live="polite"></p>
+            <button class="form-btn" type="submit"><i class="icon" data-icon="paper-plane-outline" aria-hidden="true"></i><span>เปิดแอปอีเมล</span></button>
+          </form>
+        </section>
+      </article>
+    </div>
+    <aside class="sidebar" aria-label="เจ้าของพอร์ต">
+      <div class="sidebar-info">
+        <button class="avatar-box portrait-button" id="open-portraits" type="button" aria-label="ขยายรูปโปรไฟล์ของภูริณัฐ" aria-haspopup="dialog">
+          <img id="avatar" width="1077" height="1400" alt="">
+        </button>
+        <div class="info-content">
+          <h1 class="name" id="profile-name"></h1>
+          <p class="title" id="profile-role"></p>
+          <a id="profile-resume" class="profile-resume" download hidden>ดาวน์โหลดเรซูเม่ (PDF) <span aria-hidden="true">↓</span></a>
+        </div>
+        <button class="info_more-btn" type="button" aria-expanded="false" aria-controls="profile-details" aria-label="แสดงข้อมูลติดต่อ">
+          <span>ข้อมูลติดต่อ</span><i class="icon" data-icon="chevron-down" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="sidebar-info_more" id="profile-details">
+        <div class="separator"></div>
+        <ul class="contacts-list" id="contact-list"></ul>
+        <div class="separator" id="social-divider"></div>
+        <ul class="social-list" id="social-list"></ul>
+      </div>
+    </aside>
+  </main>
+
+  <dialog class="gallery-dialog" id="gallery" aria-labelledby="gallery-title">
+    <button class="modal-close-btn" type="button" id="gallery-close" aria-label="ปิดแกลเลอรี"><i class="icon" data-icon="close-outline" aria-hidden="true"></i></button>
+    <figure class="awards-modal-figure" id="gallery-figure">
+      <img id="gallery-image" alt="">
+      <button class="awards-modal-nav" type="button" data-modal-prev aria-label="ภาพก่อนหน้า"><i class="icon" data-icon="chevron-back" aria-hidden="true"></i></button>
+      <button class="awards-modal-nav" type="button" data-modal-next aria-label="ภาพถัดไป"><i class="icon" data-icon="chevron-forward" aria-hidden="true"></i></button>
+      <span class="awards-modal-count" id="gallery-counter" aria-live="polite"></span>
+    </figure>
+    <div class="gallery-thumbnails" id="gallery-thumbnails" role="group" aria-label="เลือกภาพในแกลเลอรี" hidden></div>
+    <div class="gallery-photo-info" id="gallery-photo-info" hidden>
+      <p id="gallery-caption" aria-live="polite"></p>
+      <a id="gallery-original" target="_blank" rel="noopener noreferrer">เปิดภาพต้นฉบับ ↗</a>
+    </div>
+    <div class="modal-content">
+      <h3 class="h3 modal-title" id="gallery-title"></h3>
+      <p class="gallery-subtitle" id="gallery-subtitle"></p>
+      <p id="gallery-description"></p>
+      <section class="project-evaluation" id="project-evaluation" hidden>
+        <h4 class="h4">ผลทดสอบโมเดล</h4>
+        <p id="evaluation-summary"></p>
+        <a class="modal-project-link" id="evaluation-source" target="_blank" rel="noopener noreferrer"></a>
+      </section>
+      <a class="modal-project-link" id="gallery-link" target="_blank" rel="noopener noreferrer" hidden></a>
+      <figure class="project-video" id="gallery-video" hidden>
+        <figcaption id="video-caption"></figcaption>
+        <video controls playsinline preload="none" aria-labelledby="video-caption"></video>
+      </figure>
+    </div>
+  </dialog>
+</body>
+</html>
